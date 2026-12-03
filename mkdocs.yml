@@ -77,6 +77,7 @@ nav:
       - 試験 exam08 (11/12): exam08.md
       - 第09回 ex09 (11/19): ex09.md
       - 第10回 ex10 (11/26): ex10.md
+      - 第11回 ex11 (12/03): ex11.md
   - 環境構築:
       - Windows への WSL の導入と日本語化: setup/wsl-install.md
       - Ubuntu Linux の C 言語開発環境: setup/ubuntu-c.md
