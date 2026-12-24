@@ -35,7 +35,7 @@
 | ex12 | 12/10 | [prog2-12.pdf](slides/prog2-12.pdf) | [ex12](ex12.md) | 多次元配列 |
 | ex13 | 12/17 | [prog2-13.pdf](slides/prog2-13.pdf) | [ex13](ex13.md) | 関数の応用・再帰 |
 | ex14 | 12/24 | [prog2-14.pdf](slides/prog2-14.pdf) | [ex14](ex14.md) | 後半のまとめ |
-| exam15 | 01/07 | 準備中 | 準備中 | プログラミング試験（小テスト） |
+| exam15 | 01/07 | [prog2-15.pdf](slides/prog2-15.pdf) | 準備中 | プログラミング試験（小テスト） |
 
 </div>
 
