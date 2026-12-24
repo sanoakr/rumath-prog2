@@ -80,6 +80,7 @@ nav:
       - 第11回 ex11 (12/03): ex11.md
       - 第12回 ex12 (12/10): ex12.md
       - 第13回 ex13 (12/17): ex13.md
+      - 第14回 ex14 (12/24): ex14.md
   - 環境構築:
       - Windows への WSL の導入と日本語化: setup/wsl-install.md
       - Ubuntu Linux の C 言語開発環境: setup/ubuntu-c.md

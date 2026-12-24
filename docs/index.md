@@ -34,7 +34,7 @@
 | ex11 | 12/03 | [prog2-11.pdf](slides/prog2-11.pdf) | [ex11](ex11.md) | 変数のスコープ |
 | ex12 | 12/10 | [prog2-12.pdf](slides/prog2-12.pdf) | [ex12](ex12.md) | 多次元配列 |
 | ex13 | 12/17 | [prog2-13.pdf](slides/prog2-13.pdf) | [ex13](ex13.md) | 関数の応用・再帰 |
-| ex14 | 12/24 | [prog2-14.pdf](slides/prog2-14.pdf) | 準備中 | 後半のまとめ |
+| ex14 | 12/24 | [prog2-14.pdf](slides/prog2-14.pdf) | [ex14](ex14.md) | 後半のまとめ |
 | exam15 | 01/07 | 準備中 | 準備中 | プログラミング試験（小テスト） |
 
 </div>
